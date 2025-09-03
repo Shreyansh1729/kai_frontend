@@ -1,0 +1,91 @@
+.summary-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .summary-modal {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  
+  .summary-modal h2 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .summary-disclaimer {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 25px;
+    border-left: 3px solid #5841d8;
+    padding-left: 10px;
+    text-align: left;
+  }
+  
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .score-card {
+    background-color: #f7f7f7;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+  }
+  
+  .score-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1rem;
+    color: #444;
+  }
+  
+  .score-card .score {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #5841d8;
+    margin: 0;
+  }
+  
+  .score-card .interpretation {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 5px;
+  }
+  
+  .restart-button {
+    background-color: #5841d8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .restart-button:hover {
+    background-color: #4a37b3;
+  }
